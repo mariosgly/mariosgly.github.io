@@ -473,8 +473,8 @@ export default function MainPage() {
                   <h1 className="name">Marios Glytsos</h1>
                   <p className="ps">PhD Student · NYU Music Technology & MARL</p>
 
-                  <p className="paragraph lead">Hey there! My name is Marios Glytsos, and I'm from Athens, Greece. I'm currently a PhD student in Music Technology at New York University, working with Prof. Brian McFee. Before that, I studied Electrical and Computer Engineering at the National Technical University of Athens (NTUA), where I had the chance to work under Prof. Petros Maragos.</p>
-                  <p className="paragraph">I'm fascinated by signal and audio processing, multimodal perception, and 3D worlds, but above all, I just love building, exploring, and discovering new ways technology, creativity and discovery can meet.</p>
+                  <p className="paragraph lead">Hey there! My name is Marios Glytsos, and I'm from Athens, Greece. I'm currently a PhD student in Music Technology at New York University, working with <a href="https://brianmcfee.net/">Prof. Brian McFee</a>. Before that, I studied Electrical and Computer Engineering at the National Technical University of Athens (NTUA), where I had the chance to work under <a href="https://robotics.ntua.gr/members/maragos/">Prof. Petros Maragos</a>.</p>
+                  <p className="paragraph">I'm fascinated by audio and signal processing, representation learning and generative modeling, but above all, I just love building, exploring, and discovering new ways technology, creativity and discovery can meet.</p>
                 </div>
                 <div className="bottomRow">
                   <div className="linksBottom">
@@ -508,8 +508,8 @@ export default function MainPage() {
             <div className="mobileBody">
               <div className="textCol">
                 <div style={{ display: 'block' }}>
-                  <p className="paragraph lead">Hey there! My name is Marios Glytsos, and I'm from Athens, Greece. I'm currently a PhD student in Music Technology at New York University, working with Prof. Brian McFee. Before that, I studied Electrical and Computer Engineering at the National Technical University of Athens (NTUA), where I had the chance to work under Prof. Petros Maragos.</p>
-                  <p className="paragraph">I'm fascinated by signal and audio processing, multimodal perception, and 3D worlds, but above all, I just love building, exploring, and discovering new ways technology, creativity and discovery can meet.</p>
+                  <p className="paragraph lead">Hey there! My name is Marios Glytsos, and I'm from Athens, Greece. I'm currently a PhD student in Music Technology at New York University, working with <a href="https://brianmcfee.net/">Prof. Brian McFee</a>. Before that, I studied Electrical and Computer Engineering at the National Technical University of Athens (NTUA), where I had the chance to work under <a href="https://robotics.ntua.gr/members/maragos/">Prof. Petros Maragos</a>.</p>
+                  <p className="paragraph">I'm fascinated by audio and signal processing, representation learning and generative modeling, but above all, I just love building, exploring, and discovering new ways technology, creativity and discovery can meet.</p>
                 </div>
 
                 <div className="bottomRow">
@@ -541,7 +541,7 @@ export default function MainPage() {
               <article className="card">
                 <h2 style={{ marginTop: 0 }}>About me</h2>
                 <p>
-                  I like building things, exploring ideas, and blending music, technology, and creativity. I grew up in Athens, Greece, where I studied Computer Engineering and classical guitar. My research interests are in multimodal machine perception, which means applying deep learning to audio and visual data. This can range from 6D pose estimation for robotics to audio localization and music source separation. Music has always been a big part of my life: I perform live as a soloist and with bands, and I also produce, record, mix, and master music. Outside academia, I co-founded Caius, a startup that uses AI and satellite data to digitize and protect rural areas. With my team, we’ve mapped trails, supported sustainability projects, and were featured in Forbes Greece 30 Under 30 and funded by the European Space Agency.
+                  I like building things, exploring ideas, and blending sound, music, technology, and creativity. I grew up in Athens, Greece, where I studied Computer Engineering and classical guitar. My research interests lie in representation learning, generative modeling, and multimodal machine perception, with a particular interest in audio. This can range from self-supervised learning and audio foundation models to audio generation, music understanding, and 6D pose estimation for robotics. Music has always been a big part of my life: I perform live as a soloist and with bands, and I also produce, record, mix, and master music. Outside academia, I co-founded Caius, a startup that uses AI and satellite data to digitize and protect rural areas. With our team, we've mapped trails, supported sustainability projects, and were featured in Forbes Greece 30 Under 30 and funded by the European Space Agency.
                 </p>
               </article>
 
@@ -563,7 +563,7 @@ export default function MainPage() {
             >
               <h2 style={{ marginTop: 0 }}>About me</h2>
               <p>
-                I like building things, exploring ideas, and blending music, technology, and creativity. I grew up in Athens, Greece, where I studied Computer Engineering and classical guitar. My research interests are in multimodal machine perception, which means applying deep learning to audio and visual data. This can range from 6D pose estimation for robotics to audio localization and music source separation. Music has always been a big part of my life: I perform live as a soloist and with bands, and I also produce, record, mix, and master music. Outside academia, I co-founded Caius, a startup that uses AI and satellite data to digitize and protect rural areas. With our team, we've mapped trails, supported sustainability projects, and were featured in Forbes Greece 30 Under 30 and funded by the European Space Agency.
+                I like building things, exploring ideas, and blending sound, music, technology, and creativity. I grew up in Athens, Greece, where I studied Computer Engineering and classical guitar. My research interests lie in representation learning, generative modeling, and multimodal machine perception, with a particular interest in audio. This can range from self-supervised learning and audio foundation models to audio generation, music understanding, and 6D pose estimation for robotics. Music has always been a big part of my life: I perform live as a soloist and with bands, and I also produce, record, mix, and master music. Outside academia, I co-founded Caius, a startup that uses AI and satellite data to digitize and protect rural areas. With our team, we've mapped trails, supported sustainability projects, and were featured in Forbes Greece 30 Under 30 and funded by the European Space Agency.
               </p>
 
               {/* Floating images */}
